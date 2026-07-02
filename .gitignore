@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.next-dev/
+.next-build/
+.next-local/
+.next-production/
+.vercel/
+out/
+.env
+.env.local
